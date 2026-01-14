@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org.1999/xhtml"
+	xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Spring Boot Web App</title>
+</head>
+
+<body>
+	<h1>Spring Boot Web App</h1>
+	<hr>
+	<table>
+
+		<thead>
+			<tr>
+				<th>Id</th>
+				<th>Model</th>
+				<th>Brand</th>
+				<th>Price</th>
+				<th>Color</th>
+
+			</tr>
+		</thead>
+
+		<tbody>
+		
+			<tr th:each="laptop:${allLaptopInfo}">
+				<td th:text="${laptop.id}">Id</td>
+
+				<td th:text="${laptop.model}">Model</td>
+				<td th:text="${laptop.brand}">Brand</td>
+				<td th:text="${laptop.price}">Price</td>
+				<td th:text="${laptop.color}">Color</td>
+
+			</tr>
+		</tbody>
+	</table>
+
+</body>
+</html>
