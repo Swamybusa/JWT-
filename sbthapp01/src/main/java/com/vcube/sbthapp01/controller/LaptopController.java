@@ -10,6 +10,8 @@ import com.vcube.sbthapp01.repo.LaptopRepo;
 @Controller
 public class LaptopController {
 
+	//field injection
+	//for creating object
 	@Autowired
 	LaptopRepo laptopRepo;
 
